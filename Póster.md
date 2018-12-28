@@ -1,0 +1,4 @@
+![](https://github.com/UR-INFORM-GRADO-ENF/Infecciones-nosocomiales/blob/master/P%C3%B3ster.PNG)
+
+En este póster hemos querido contrastar dos artículos diferentes: por un lado ver el análisis realizado el pasado año en mas de 170 hospitales en España viendo que infecciones nosocomiales son las mas frecuentes y como respondían ante el tratamiento con antibiótico apropiado. Y el segundo articulo, explicamos la evolución de los marcadores de la multirresistencia de distintas bacterias que causan infecciones, remarcando aquellas que causan infecciones nosocomiales. 
+Queriendo mostrar con estos dos artículos el constante incremento de la multiressitencia e impulsar la búsqueda de nuevas opciones terapéuticas de mayor efectividad. 
